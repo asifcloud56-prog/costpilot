@@ -25,6 +25,8 @@ CostPilot's goal is to shorten that loop: measure real usage, compare it with wh
 3. **Recommends right-sizing:** a Python script reads p95 CPU and memory usage from Prometheus, adds a 30% safety margin and compares it against the requested resources.
 4. **Validates the change:** it applies the recommendation, repeats the load test and produces a before/after table.
 
+![CI passing, including the Trivy image scan](docs/images/ci-green.png)
+
 ## First result (controlled test)
 
 The demo app was deliberately deployed with oversized requests (0.4 CPU, 512 MiB memory per pod, 2 pods) to check that the pipeline detects waste and that applying its recommendation is safe. The same 7-minute k6 load test (up to 20 virtual users) ran before and after.
@@ -132,6 +134,8 @@ make app
 ```
 
 ## Before/after validation
+
+![Before/after right-sizing comparison](docs/images/compare-table.png)
 
 The key question is whether the recommendations are safe: do requests drop while performance stays the same? The workflow below answers it (run `make prometheus` in a second terminal for step 3).
 
