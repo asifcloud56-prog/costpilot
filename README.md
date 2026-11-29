@@ -1,6 +1,6 @@
 # CostPilot
 
-**Open-source, cost-aware DevOps tooling for Kubernetes.**
+**Cost-aware DevOps tooling for Kubernetes.**
 CostPilot finds over-provisioned workloads, recommends right-sized resource requests, and (on the roadmap) brings cost feedback directly into the pull-request workflow.
 
 > **Status: work in progress.** The data pipeline, right-sizing report and before/after validation work (first result below). The pull-request cost bot and policy guardrails are in development. See the [roadmap](#roadmap).
@@ -181,8 +181,8 @@ Results are written to `results/comparison.md`.
 
 ## Contributing
 
-Issues and pull requests are welcome. This is an early-stage learning and portfolio project, so feedback on the approach is especially appreciated.
+This project is published for viewing and evaluation only, so pull requests and code contributions are not accepted. Feedback on the approach is welcome as a GitHub issue.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+All rights reserved. This repository is view-only: no copying, modification or reuse without written permission. See [LICENSE](LICENSE).
